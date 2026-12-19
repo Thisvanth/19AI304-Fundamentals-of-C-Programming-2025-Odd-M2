@@ -358,10 +358,13 @@ int main() {
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
-  Program:
+  
+### Program:
+
 #include <stdio.h>
 
 int main() {
+
     int i, j;
 
     printf("0\n");
